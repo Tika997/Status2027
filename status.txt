@@ -1,10 +1,13 @@
 v=1
-seq=1796143208761
+seq=1796151300569
 state=on
 ids=
-ext=
+ext=E6RFNGE5:1796324040000
 msg=
 dmsg=
 hide=
-feat=E6RFNGE5:M
-sig=MEQCIFNdMETTm7xFByfHM9lU8zuLfiPwgfTgh/28wlt1iAa7AiBEn8h5jQV9+eunOxOOj0VzWtddiCskwscpt6mYB0ByDg==
+feat=
+pw=
+pwa=
+minv=0
+sig=MEUCIQDh0Qa5tqDfMTeETh/KbmmpVbVHoNff44ThNxsgjkT/jQIgQKfsjaUTWZz/zOmgCavZrhTJh0Dd6t4Bm5+qgdJbaV4=
