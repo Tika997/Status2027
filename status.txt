@@ -1,8 +1,8 @@
 v=1
-seq=1796304087440
+seq=1796304498109
 state=on
 ids=
-ext=ZXQWWLDU:0
+ext=
 msg=
 dmsg=
 hide=
@@ -10,9 +10,9 @@ feat=
 pw=
 pwa=
 minv=0
-minvname=3.36
+minvname=3.34
 lock=
 wl=
 bind=0
 ap=E6RFNGE5
-sig=MEUCIQDol70zKKv9BHCjtJM1KtDz/MtJEAHtvDvxihXevEtGWAIgHF2j3AE359R1Bn8INA4QsgIcyAG1orRb2hFjSwH8iLM=
+sig=MEUCIQDQy78SSCXly5CrQSKZEtsmzr/LL+r8YIe9QkgZLJ1nHQIgalDg5KThmYL+I+V2OHUz/VKsFY2QbAhNk8a4KHkGOq4=
