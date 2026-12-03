@@ -1,8 +1,8 @@
 v=1
-seq=1796304730426
+seq=1796304988718
 state=on
 ids=
-ext=ZXQWWLDU:0
+ext=E6RFNGE5:0,ZXQWWLDU:0
 msg=
 dmsg=
 hide=
@@ -15,4 +15,4 @@ lock=
 wl=
 bind=0
 ap=E6RFNGE5
-sig=MEUCIHBIHNgmdlPqxkedfQy3AemhthVziX+tWaIJoHjxBw3MAiEA0fSP9Vk+jA1un6iD6KSRVKRPmJb9u01N87t6bjRe06k=
+sig=MEUCIQCzukM9yMSTJhxr38brAhc4b8VZL1Z0mPIsGN6MldIxcQIgNyvfYBFNPyd1bzBQaWatFRx9yF0Ktw7VSWBqCwpdZn4=
