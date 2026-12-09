@@ -1,12 +1,12 @@
 v=1
-seq=1796840616703
+seq=1796842128255
 state=
 ids=
 ext=
 msg=
 dmsg=
 hide=K7HSFL4L:
-feat=K7HSFL4L:
+feat=K7HSFL4L:G
 pw=K7HSFL4L:p2$120000$ZzYEkQZM/baTHqPKzspnwA==$ab8c60dd4323800704ab075708bf252b938803c4f389d3aad0a1402bd2735bd8
 pwa=
 minv=0
@@ -16,4 +16,4 @@ wl=
 bind=0
 ap=
 wipe=
-sig=MEYCIQDg6YlWMyai5xYO2ATHf7lmNhaa5tkQ4l233PAGfO5qhwIhAOgIcyX0mwfsH2qxOh8+VDqwljYrhFAvew7pdJuQvDh2
+sig=MEUCIQDfLEBZmxeN96Fd3gzQ1AkGl7S86pVm6p85bgAY2B8iNQIgZ/yHmtSGbSF7SWHicUz7tq2f6Nc7kczfBpd4TXff9lc=
